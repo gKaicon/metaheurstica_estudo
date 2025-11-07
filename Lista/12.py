@@ -1,6 +1,6 @@
 def maior(lista):
     if not lista:
-        return None  # Retorna None se a lista estiver vazia
+        return None 
     maior_numero = lista[0]
     for numero in lista:
         if numero > maior_numero:
